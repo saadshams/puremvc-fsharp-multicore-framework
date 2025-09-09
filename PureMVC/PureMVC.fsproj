@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Interfaces\IProxy.fs" />
+        <Compile Include="Patterns\Proxy\Proxy.fs" />
+        <None Include="..\.gitignore" />
+        <None Include="..\LICENSE" />
+        <None Include="..\README.md" />
+        <None Include="..\VERSION" />
+    </ItemGroup>
+
+</Project>
